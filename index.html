@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+
+        <h1 class="title">🐍 Snake Game</h1>
+
+        <div class="score-board">
+            Score: <span id="score">0</span> |
+            High Score: <span id="highScore">0</span>
+        </div>
+
+        <div id="menu">
+            <h2>Select Difficulty</h2>
+
+            <select id="difficulty">
+                <option value="200">Easy</option>
+                <option value="150" selected>Medium</option>
+                <option value="100">Hard</option>
+            </select>
+
+            <br><br>
+
+            <button id="startBtn">Start Game</button>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="400">
+            Your browser does not support HTML5 Canvas
+        </canvas>
+
+        <button id="restartBtn">Restart Game</button>
+        <div id="gameOverScreen">
+    <h2>💀 Game Over</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <button id="playAgainBtn">Play Again</button>
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
